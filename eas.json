@@ -1,0 +1,14 @@
+{
+  "cli": { "version": ">= 12.0.0" },
+  "build": {
+    "tv-apk": {
+      "distribution": "internal",
+      "android": { "buildType": "apk" },
+      "env": { "EXPO_TV": "1" }
+    },
+    "tv-store": {
+      "android": { "buildType": "app-bundle" },
+      "env": { "EXPO_TV": "1" }
+    }
+  }
+}
